@@ -1,0 +1,3 @@
+/home/rvm07/client-server/build/CMakeFiles/myserver.dir
+/home/rvm07/client-server/build/CMakeFiles/edit_cache.dir
+/home/rvm07/client-server/build/CMakeFiles/rebuild_cache.dir
